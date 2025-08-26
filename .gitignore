@@ -1,0 +1,34 @@
+# Laravel & PHP
+/vendor/
+/.env
+.env.*
+/.phpunit.result.cache
+Homestead.yaml
+Homestead.json
+
+# Laravel storage
+/public/storage
+/storage/*.key
+
+# Node / JS / Tailwind
+/node_modules/
+/npm-debug.log
+/yarn-error.log
+/pnpm-debug.log*
+
+# Vite / Tailwind build output
+/public/build/
+/public/hot
+/public/css/app.css
+/public/js/app.js
+
+# Logs
+*.log
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# IDE / OS
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
